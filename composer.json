@@ -19,7 +19,7 @@
     "magento/module-quote": "*",
     "magento/module-sales": "*",
     "magento/module-store": "*",
-    "openreceive/magento2-engine": "0.6.3"
+    "openreceive/magento2-engine": "0.6.4"
   },
   "autoload": {
     "files": [
