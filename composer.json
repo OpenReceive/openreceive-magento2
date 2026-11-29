@@ -1,0 +1,32 @@
+{
+  "name": "openreceive/magento2-module",
+  "description": "Accept Bitcoin Lightning payments in Magento Open Source with your own wallet and existing database. Optional USDT, USDC, SOL and ETH swaps settle as BTC over Lightning.",
+  "type": "magento2-module",
+  "license": "MIT",
+  "homepage": "https://openreceive.org/integrations/magento",
+  "support": {
+    "issues": "https://github.com/OpenReceive/openreceive/issues",
+    "source": "https://github.com/OpenReceive/openreceive",
+    "docs": "https://openreceive.org/guides/quickstart-magento"
+  },
+  "require": {
+    "php": "~8.2.0 || ~8.3.0 || ~8.4.0",
+    "magento/framework": "^103.0.7",
+    "magento/module-checkout": "*",
+    "magento/module-config": "*",
+    "magento/module-customer": "*",
+    "magento/module-payment": "*",
+    "magento/module-quote": "*",
+    "magento/module-sales": "*",
+    "magento/module-store": "*",
+    "openreceive/magento2-engine": "0.6.3"
+  },
+  "autoload": {
+    "files": [
+      "registration.php"
+    ],
+    "psr-4": {
+      "OpenReceive\\Payment\\": ""
+    }
+  }
+}
