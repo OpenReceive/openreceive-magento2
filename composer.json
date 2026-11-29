@@ -10,7 +10,7 @@
     "docs": "https://openreceive.org/guides/quickstart-magento"
   },
   "require": {
-    "php": "~8.2.0 || ~8.3.0 || ~8.4.0",
+    "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0",
     "magento/framework": "^103.0.7",
     "magento/module-checkout": "*",
     "magento/module-config": "*",
@@ -19,7 +19,7 @@
     "magento/module-quote": "*",
     "magento/module-sales": "*",
     "magento/module-store": "*",
-    "openreceive/magento2-engine": "0.6.4"
+    "openreceive/magento2-engine": "0.6.5"
   },
   "autoload": {
     "files": [
